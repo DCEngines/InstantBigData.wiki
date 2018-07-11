@@ -2,7 +2,7 @@
 
 * [How to Access InstantBigData via VPN](https://github.com/DCEngines/InstantBigData/wiki/vpn)
 
-* [FAQ](https://github.com/DCEngines/InstantBigData/wiki/faq)
+* [Frequently Asked Questions](https://github.com/DCEngines/InstantBigData/wiki/faq)
   
 * **User's Guide**
   * [Overview](https://github.com/DCEngines/InstantBigData/wiki/overview)
