@@ -7,4 +7,4 @@ The Dashboard provides information about the active host and Docker running on i
 * Docker version installed on active host, and
 * CPU and Memory on active host.
 
-![CMUI-dashboard-image](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/dashboard.png)
+![CMUI Dashboard Image](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/dashboard.png)
