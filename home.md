@@ -11,12 +11,12 @@ Each Big Data package is in containerized form. For those who are new to contain
 CM-ui is an easy to use Docker container management web UI. The web UI allows user to view, manage and administer containers and networks.
 
 ## Packages
-Currently, we offer Five separate packages:
-1. Cloudera CDH Package. --- Add Link ---
-2. Hortworks HDP Package. --- Add Link ---
-3. Cloudera CDH Hue Package. --- Add Link ---
-4. Hortworks HDP Spark2 Package. --- Add Link ---
-5. Hortworks HDP Hive Package. --- Add Link ---
+Currently, we offer 5 packages:
+1. [Cloudera CDH](https://github.com/DCEngines/InstantBigData/wiki/cloudera-cdh-package)
+2. [Hortworks HDP](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-package)
+3. [Cloudera CDH Hue](https://github.com/DCEngines/InstantBigData/wiki/cloudera-cdh-hue-package)
+4. [Hortworks HDP Spark2](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-spark2-package)
+5. [Hortworks HDP Hive](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-hive-package)
 
 ## Dataset
 > TBD
