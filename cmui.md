@@ -1,7 +1,13 @@
-# Container Management User Interface(CM-UI)
--- defination and credential --
+# Container Management User Interface(CMUI)
+CMUI is an easy to use Docker container management web UI. The web UI allows user to view, manage and administer containers and networks.
 
-The Following are Features of the CM-UI:
+**NOTE:** In order to login CMUI, use below credentials:
+          
+          User : admin
+
+          Password : admin@123
+
+The Following are Features in the CMUI:
 * [Service View](https://github.com/DCEngines/InstantBigData/wiki/service-view)
 * [Active Host](https://github.com/DCEngines/InstantBigData/wiki/active-host)
 * [Dashboard](https://github.com/DCEngines/InstantBigData/wiki/cm-ui-dashboard)
