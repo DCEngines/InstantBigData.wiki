@@ -13,7 +13,7 @@
     * [Cloudera CDH Hue](https://github.com/DCEngines/InstantBigData/wiki/cloudera-cdh-hue-package)
     * [Hortworks HDP Spark2](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-spark2-package)
     * [Hortworks HDP Hive](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-hive-package)
-  * [CM-ui](https://github.com/DCEngines/InstantBigData/wiki/cm-ui)
+  * [CMui](https://github.com/DCEngines/InstantBigData/wiki/cm-ui)
     * [Service View](https://github.com/DCEngines/InstantBigData/wiki/cmui-service-view)
     * [Active Host](https://github.com/DCEngines/InstantBigData/wiki/cmui-active-host)
     * [Dashboard](https://github.com/DCEngines/InstantBigData/wiki/cmui-dashboard)
