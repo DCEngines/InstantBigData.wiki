@@ -8,13 +8,13 @@ CMUI is an easy to use Docker container management web UI. The web UI allows use
           Password : admin@123
 
 The Following are Features in the CMUI:
-* [Service View](https://github.com/DCEngines/InstantBigData/wiki/service-view)
-* [Active Host](https://github.com/DCEngines/InstantBigData/wiki/active-host)
-* [Dashboard](https://github.com/DCEngines/InstantBigData/wiki/cm-ui-dashboard)
-* [Containers](https://github.com/DCEngines/InstantBigData/wiki/cm-ui-containers)
-* [Container details](https://github.com/DCEngines/InstantBigData/wiki/cm-ui-Container-details)
-* [Networks](https://github.com/DCEngines/InstantBigData/wiki/cm-ui-networks)
-* [Network details](https://github.com/DCEngines/InstantBigData/wiki/cm-ui-network-details)
-* [Cluster View](https://github.com/DCEngines/InstantBigData/wiki/cm-ui-cluster-view)
-* [Node details](https://github.com/DCEngines/InstantBigData/wiki/cm-ui-node-details) 
+* [Service View](https://github.com/DCEngines/InstantBigData/wiki/cmui-service-view)
+* [Active Host](https://github.com/DCEngines/InstantBigData/wiki/cmui-active-host)
+* [Dashboard](https://github.com/DCEngines/InstantBigData/wiki/cmui-dashboard)
+* [Containers](https://github.com/DCEngines/InstantBigData/wiki/cmui-containers)
+* [Container details](https://github.com/DCEngines/InstantBigData/wiki/cmui-Container-details)
+* [Networks](https://github.com/DCEngines/InstantBigData/wiki/cmui-networks)
+* [Network details](https://github.com/DCEngines/InstantBigData/wiki/cmui-network-details)
+* [Cluster View](https://github.com/DCEngines/InstantBigData/wiki/cmui-cluster-view)
+* [Node details](https://github.com/DCEngines/InstantBigData/wiki/cmui-node-details) 
 
