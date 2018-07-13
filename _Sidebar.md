@@ -5,7 +5,6 @@
 * [Frequently Asked Questions](https://github.com/DCEngines/InstantBigData/wiki/faq)
   
 * **User's Guide**
-  * [Overview](https://github.com/DCEngines/InstantBigData/wiki/overview)
   * Packages
     * [Cloudera CDH](https://github.com/DCEngines/InstantBigData/wiki/cloudera-cdh-package)
     * [Hortworks HDP](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-package)
