@@ -3,7 +3,7 @@ HDP Hive package consists of a cluster of 4 containers on a host(Servicehost). A
 
 Servicehost is part of docker swarm cluster and further one can add a more additional host(s) to docker swarm with Ambari agent container running on the new host. Additional host's container is part of the **ibd** network, enabling the user to add the container to the HDP Cluster using HDP Amabri Manager(AM) UI.
 
------Image-----
+![HDP Architecture Image](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/hdp-arch.png)
 
 The user can add maximum 5 additional hosts to docker swarm and can add maximum 5 additional containers to the Cluster from CMUI. 
 
