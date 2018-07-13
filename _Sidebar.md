@@ -21,6 +21,5 @@
     * [Network details](https://github.com/DCEngines/InstantBigData/wiki/cmui-network-details)
     * [Cluster View](https://github.com/DCEngines/InstantBigData/wiki/cmui-cluster-view)
     * [Node details](https://github.com/DCEngines/InstantBigData/wiki/cmui-node-details) 
-  * [Additional Host](https://github.com/DCEngines/InstantBigData/wiki/additional-host)
 
 * [Sample Applications](https://github.com/DCEngines/InstantBigData/wiki/sample-apps)
