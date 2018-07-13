@@ -5,7 +5,7 @@ Servicehost is part of docker swarm cluster and further one can add a more addit
 
 -----Image-----
 
-The user can add maximum 5 additional hosts to docker swarm and can add maximum add 5 additional containers to the Cluster from CMUI. 
+The user can add maximum 5 additional hosts to docker swarm and can add maximum 5 additional containers to the Cluster from CMUI. 
 
 ## /etc/hosts Configuration
 User's host should have entries in **/etc/hosts** file to work Cloudera web UI properly :
@@ -28,7 +28,23 @@ Following are the services provided in the Cloudera CDH Cluster:
 8. ZOOKEEPER 	
 
 ## Servicehost Resource
-Servicehost consist of
-* Storage : 500GB
-* RAM     : 128GB
-* Cores   : 32
+There are two offering for Cloudera CDH:
+1. On Basic Plan, Servicehost consist of
+   * Storage : 500GB
+   * RAM     : 64GB
+   * Cores   : 16
+2. On Performance Plan, Servicehost consist of
+   * Storage : 1TB
+   * RAM     : 128GB
+   * Cores   : 32
+
+## Additional Host Resource
+There are two offering for Cloudera CDH additional new host:
+1. Basic Plan consist of
+   * Storage : 500GB
+   * RAM     : 2GB
+   * Cores   : 2
+2. Performance Plan consist of
+   * Storage : 1TB
+   * RAM     : 2GB
+   * Cores   : 2
