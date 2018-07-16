@@ -18,22 +18,25 @@ If the user adds new container through CMUI(ADD Container feature) , then the us
 ```  
 ## Services
 Following are the services provided in the HDP Cluster:
-1.  HDFS
-2.  YARN
-3.  MapReduce2
-4.  Tez
-5.  Hive
-6.  HBase
-7.  Pig
-8.  Sqoop
-9.  Oozie
-10. ZooKeeper
-11. Flume
-12. Kafka
-13. Spark2
-14. Zeppelin Notebook
-15. Mahout
-16. MongoDB
+
+| Service |  Version |  
+| --- | --- |
+| HDFS | 2.7.3 |
+| YARN | 2.7.3 |
+| MapReduce2 | 2.7.3 |
+| Tez | 0.7.0 |
+| Hive | 1.2.1 |
+| HBase | 1.1.2 |
+| Pig | 0.16.0 |
+| Sqoop | 1.4.6 |
+| Oozie | 4.2.0 |
+| ZooKeeper | 3.4.6 |
+| Flume | 1.5.2 |
+| Kafka | 1.0.0 |
+| Spark2 | 2.3.0 |
+| Zeppelin Notebook | 0.7.3 |
+| Mahout | 0.9.0 |
+| MongoDB | 3.2 |
 
 ## Servicehost Resource
 There are two offering for HDP:
