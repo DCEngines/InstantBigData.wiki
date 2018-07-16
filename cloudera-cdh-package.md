@@ -18,14 +18,17 @@ If the user adds new container through CMUI(ADD Container feature) , then the us
 ```  
 ## Services
 Following are the services provided in the Cloudera CDH Cluster:
-1. HBASE 	
-2. HDFS 	
-3. HIVE 	
-4. HUE 	
-5. OOZIE 	
-6. SPARK 	
-7. YARN 	
-8. ZOOKEEPER 	
+
+| Service | Version |
+| --- | --- |
+| HBASE | 1.2.0 |
+| HDFS | 2.6.0 | 
+| HIVE | 1.1.0 |
+| HUE | 3.9.0 |
+| OOZIE | 4.1.0 |
+| SPARK | 1.6.0|
+| YARN | 2.6.0 |
+| ZOOKEEPER | 3.4.5 |
 
 ## Servicehost Resource
 There are two offering for Cloudera CDH:
