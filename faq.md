@@ -149,6 +149,7 @@ Following are the support resources: -
 * Sample Applications 
 * Videos
 * Slack Group
+
 For more, please visit [InstantBigData wiki](https://github.com/DCEngines/InstantBigData/wiki).
 
 ### Q) How to resolve frequent disconnectivity of VPN?
