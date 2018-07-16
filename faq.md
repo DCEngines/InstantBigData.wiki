@@ -134,7 +134,7 @@ sh> ssh root@<services_host_ip> -p 7777
   * Cores : 2
 
 ### Q) What is the provisioning time of InstantBigData packages?
-Zero time. The cluster comes pre-deployed, pre-configured. 
+5 to 10 minutes time. The cluster comes pre-deployed, pre-configured. 
 
 ### Q) Where are the Sample Applications? How do I run them?
 > TBD
