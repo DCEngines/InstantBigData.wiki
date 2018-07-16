@@ -7,6 +7,8 @@ Servicehost is part of docker swarm cluster and further one can add a more addit
 
 The user can add maximum 5 additional hosts to docker swarm and can add maximum 5 additional containers to the Cluster from CMUI. 
 
+##### Note: User make sure each container has unique name. If two containers are with same name, it will be difficult to docker to dns to those containers.
+
 ## /etc/hosts Configuration
 User's host should have entries in **/etc/hosts** file to work Cloudera web UI properly :
 ```sh
