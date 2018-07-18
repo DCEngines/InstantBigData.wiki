@@ -17,8 +17,6 @@
     * [Dashboard](https://github.com/DCEngines/InstantBigData/wiki/cmui-dashboard)
     * [Containers](https://github.com/DCEngines/InstantBigData/wiki/cmui-containers)
     * [Container details](https://github.com/DCEngines/InstantBigData/wiki/cmui-Container-details)
-    * [Networks](https://github.com/DCEngines/InstantBigData/wiki/cmui-networks)
-    * [Network details](https://github.com/DCEngines/InstantBigData/wiki/cmui-network-details)
     * [Cluster View](https://github.com/DCEngines/InstantBigData/wiki/cmui-cluster-view)
     * [Node details](https://github.com/DCEngines/InstantBigData/wiki/cmui-node-details) 
 
