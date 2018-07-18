@@ -24,7 +24,7 @@ Currently, we offer 5 packages:
 ## Ask for Help
    If you run into any issues, 
    
-   Go to our Slack Group [instantbigdata.slack.com](https://instantbigdata.slack.com)
+   Go to our Slack Group [instantbigdata.slack.com](https://join.slack.com/t/instantbigdata/shared_invite/enQtMjk2NTc4NjIzNzQ2LTk2MDBkMmZlNjA3MzZhNjlmZWQ1Y2NlOGJjMjIwZWRjZGQ3MmZhYjdhMGIwYTdlZjFhZTQ3ODFlMzlhNjdhMDg)
 
    Or, Mail us at bdl-support@dcengines.net ----- ? -----
 ## Website
