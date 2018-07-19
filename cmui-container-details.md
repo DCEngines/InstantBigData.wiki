@@ -15,13 +15,15 @@ Following are sections of Container details:
   * **Status:** Status of the container.
   * **Created:** Time when container created.
   * **Finished:** Time when container stopped or killed.
+  * **Start Time:** Time when container started.
   * **Stats:** Display a live stream of container resource usage statistics.
   * **Logs:** Fetch the logs of the container.
   * **Console:** Access to the shell of the container.
   * **Inspect:** Fetch low-level information on Docker objects of the container. 
 * **Container details:**
-  * **Image:** Name of the image used to run the container.
   * **Port Configuration:** Which container ports are exposed and being mapped to hosts ports.  
   * **CMD:** The command to be executed when running the image.
   * **ENV:**  Environment variables of the container.
   * **Restart policies:** restart policies used for the container
+* **Connected networks:**
+    This section of Container details list out the networks to which container is connected.
