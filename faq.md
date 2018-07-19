@@ -13,7 +13,7 @@ For more about the package, refer to [InstantBigData wiki](https://github.com/DC
 ### Q) What `/etc/hosts` configuration to be done when additional host is added?
 If the user adds additional host, a container is also present on that host to be added to container cluster. The user has to make the entry in /etc/hosts file for this newly added container to access web ui running on that container, the format is as below:
 ```sh
-<host_ip_where_container_is_running>    <container_host_name>
+<Servicehost_IP>    as.ibd ag1.ibd ag2.ibd ag3.ibd <container_host_name>
 ```
 
 ### Q) What is Container Management UI and its features? 
