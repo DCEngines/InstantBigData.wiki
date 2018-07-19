@@ -16,7 +16,7 @@ User's host should have entries in **/etc/hosts** file to work Cloudera web UI p
  ```
 If the user adds new container through CMUI(ADD Container feature) , then the user has to make the entry in /etc/hosts file for this newly added container, the format is as below:
 ```sh
-<Servicehost_IP>    <container_host_name>
+<Servicehost_IP>    as.ibd ag1.ibd ag2.ibd ag3.ibd <container_host_name>
 ```  
 ## Services
 Following are the services provided in the Cloudera CDH Cluster:
