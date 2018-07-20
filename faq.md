@@ -90,6 +90,13 @@ CM-ui is an easy to use docker container management UI. The web UI allows user t
 | YARN | 2.6.0 |
 | ZOOKEEPER | 3.4.5 |
 
+### Q) What is CMUI Credential?
+In order to login CMUI, use below credential:
+          
+          User : admin
+
+          Password : admin@123
+
 ### Q) How do I access different services(or container)?
 One can access services by going into the container using ssh. On Container section in CMUI, one get the ssh details for each container and run ssh from the local shell and use `root:root@123` credentials.
 
