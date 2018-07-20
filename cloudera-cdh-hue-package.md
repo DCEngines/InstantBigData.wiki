@@ -18,6 +18,56 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 ```sh
 <Servicehost_IP>    as.ibd ag1.ibd ag2.ibd ag3.ibd <container_host_name>
 ```  
+## CDH Hue Configuration Details
+### Basic Plan
+#### mapred-site.xml
+	mapreduce.map.memory.mb=1280
+	mapreduce.map.java.opts=-Xmx1024m
+	mapreduce.reduce.memory.mb=2560
+	mapreduce.reduce.java.opts=-Xmx2048m
+	mapreduce.task.io.sort.mb=512
+	
+#### yarn-site.xml	
+	yarn.scheduler.minimum-allocation-mb=1280
+	yarn.scheduler.maximum-allocation-mb=5120
+	yarn.nodemanager.resource.memory-mb=5120
+	yarn.app.mapreduce.am.resource.mb=1280
+	yarn.app.mapreduce.am.command-opts=-Xmx1024m
+	
+#### tez-site.xml	
+	tez.am.resource.memory.mb=2560
+	tez.am.java.opts=-Xmx2048m
+	
+#### hive-site.xml	
+	hive.tez.container.size=1280
+	hive.tez.java.opts=-Xmx1024m
+	hive.auto.convert.join.noconditionaltask.size=268435000
+
+### Performance Plan
+#### mapred-site.xml	
+	mapreduce.map.memory.mb=3072
+	mapreduce.map.java.opts=-Xmx2048m
+	mapreduce.reduce.memory.mb=3072
+	mapreduce.reduce.java.opts=-Xmx2048m
+	mapreduce.task.io.sort.mb=1024
+	
+#### yarn-site.xml	
+	yarn.scheduler.minimum-allocation-mb=3072
+	yarn.scheduler.maximum-allocation-mb=12288
+	yarn.nodemanager.resource.memory-mb=12288
+	yarn.app.mapreduce.am.resource.mb=3072
+	yarn.app.mapreduce.am.command-opts=-Xmx2048m
+	
+#### tez-site.xml	
+	tez.am.resource.memory.mb=3072
+	tez.am.java.opts=-Xmx2048m
+	tez.runtime.io.sort.mb=1024
+	
+#### hive-site.xml	
+	hive.tez.container.size=3072
+	hive.tez.java.opts=-Xmx2048m
+	hive.auto.convert.join.noconditionaltask.size=671088000
+
 ## Services
 Following are the services provided in the Cloudera CDH Cluster:
 
