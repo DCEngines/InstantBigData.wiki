@@ -47,7 +47,7 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 	hive.auto.convert.join.noconditionaltask.size=671088000 
 
 ### spark-default.conf
-	spark.yarn.executor.memoryOverhaed=1228mb
+	spark.yarn.executor.memoryOverhead=1228mb
 	spark.executor.memory=7332mb       
 
 ## Performance Plan
@@ -76,7 +76,7 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 	hive.auto.convert.join.noconditionaltask.size=1610612000
 
 ### spark-default.conf
-	spark.yarn.executor.memoryOverhaed=2867mb
+	spark.yarn.executor.memoryOverhead=2867mb
 	spark.executor.memory=17203mb
 
 ## Services
