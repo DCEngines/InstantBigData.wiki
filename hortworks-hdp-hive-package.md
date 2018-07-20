@@ -19,6 +19,58 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 ```sh
 <Servicehost_IP>    as.ibd ag1.ibd ag2.ibd ag3.ibd <container_host_name>
 ```  
+## HDP Spark2 Configuration Details
+### Basic Plan
+#### mapred-site.xml	
+	mapreduce.map.memory.mb=1536
+	mapreduce.map.java.opts=-Xmx2048m
+	mapreduce.reduce.memory.mb=3072
+	mapreduce.reduce.java.opts=-Xmx2048m
+	mapreduce.task.io.sort.mb=512
+	
+#### yarn-site.xml	
+	yarn.scheduler.minimum-allocation-mb=1536
+	yarn.scheduler.maximum-allocation-mb=6144
+	yarn.nodemanager.resource.memory-mb=6144
+	yarn.app.mapreduce.am.resource.mb=1536
+	yarn.app.mapreduce.am.command-opts=-Xmx1024m
+	
+#### tez-site.xml	
+	tez.am.resource.memory.mb=3072
+	tez.am.java.opts=-Xmx2048m
+	tez.runtime.io.sort.mb=512
+	
+	
+#### hive-site.xml	
+	hive.tez.container.size=1536
+	hive.tez.java.opts=-Xmx1024m
+	hive.auto.convert.join.noconditionaltask.size=268435000
+
+### Performance Plan
+#### mapred-site.xml	
+	mapreduce.map.memory.mb=3584
+	mapreduce.map.java.opts=-Xmx2560m
+	mapreduce.reduce.memory.mb=3584
+	mapreduce.reduce.java.opts=-Xmx2560m
+	mapreduce.task.io.sort.mb=1280
+	
+#### yarn-site.xml	
+	yarn.scheduler.minimum-allocation-mb=3584
+	yarn.scheduler.maximum-allocation-mb=14336
+	yarn.nodemanager.resource.memory-mb=14336
+	yarn.app.mapreduce.am.resource.mb=3584
+	yarn.app.mapreduce.am.command-opts=-Xmx2560m
+	
+#### tez-site.xml	
+	tez.am.resource.memory.mb=3584
+	tez.am.java.opts=-Xmx2560m
+	tez.runtime.io.sort.mb=1280
+	
+#### hive-site.xml	
+	hive.tez.container.size=3584
+	hive.tez.java.opts=-Xmx2560m
+	hive.auto.convert.join.noconditionaltask.size=805306000
+
 ## Services
 Following are the services provided in the HDP Cluster:
 
