@@ -5,7 +5,7 @@ Servicehost is part of docker swarm cluster and further one can add a more addit
 
 ![CDH Architecture Image](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/cdh-arch.png)
 
-The user can add maximum 5 additional hosts to docker swarm and can add maximum 5 additional containers to the Cluster from CMUI. 
+The user can add maximum 5 additional hosts to the Cluster from CMUI. 
 
 ##### Note: User make sure each container has unique name. If two containers are with same name, it will be difficult to docker to dns to those containers.
 
