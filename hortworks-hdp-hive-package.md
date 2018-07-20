@@ -14,7 +14,8 @@ User's host should have entries in **/etc/hosts** file to work Ambari web UI pro
 ```sh
 <Servicehost_IP>  as.ibd ag1.ibd ag2.ibd ag3.ibd
  ```
-If the user adds new container through CMUI(ADD Container feature) , then the user has to make the entry in /etc/hosts file for this newly added container, the format is as below:
+If the user adds new container through CMUI(ADD Container feature) and if services inside the container has a WEB UI , then the user has to make the entry in /etc/hosts file for this newly added container , the format is as below:
+
 ```sh
 <Servicehost_IP>    as.ibd ag1.ibd ag2.ibd ag3.ibd <container_host_name>
 ```  
