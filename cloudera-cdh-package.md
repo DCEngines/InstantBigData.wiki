@@ -38,14 +38,8 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 	yarn.app.mapreduce.am.resource.mb=3072
 	yarn.app.mapreduce.am.command-opts=-Xmx2048m
 	
-#### tez-site.xml	
-	tez.am.resource.memory.mb=3072
-	tez.am.java.opts=-Xmx2048m
-	tez.runtime.io.sort.mb=1024
 	
 #### hive-site.xml	
-	hive.tez.container.size=3072
-	hive.tez.java.opts=-Xmx2048m
 	hive.auto.convert.join.noconditionaltask.size=671088000 
 
 #### spark-default.conf
@@ -66,15 +60,8 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 	yarn.nodemanager.resource.memory-mb=28672
 	yarn.app.mapreduce.am.resource.mb=7168
 	yarn.app.mapreduce.am.command-opts=-Xmx5120m
-	
-#### tez-site.xml	
-	tez.am.resource.memory.mb=7168
-	tez.am.java.opts=-Xmx5120m
-	tez.runtime.io.sort.mb=1792
-	
+
 #### hive-site.xml	
-	hive.tez.container.size=7168
-	hive.tez.java.opts=-Xmx5120m
 	hive.auto.convert.join.noconditionaltask.size=1610612000
 
 #### spark-default.conf
