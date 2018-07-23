@@ -35,14 +35,8 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 	yarn.nodemanager.resource.memory-mb=5120
 	yarn.app.mapreduce.am.resource.mb=1280
 	yarn.app.mapreduce.am.command-opts=-Xmx1024m
-	
-#### tez-site.xml	
-	tez.am.resource.memory.mb=2560
-	tez.am.java.opts=-Xmx2048m
-	
+
 #### hive-site.xml	
-	hive.tez.container.size=1280
-	hive.tez.java.opts=-Xmx1024m
 	hive.auto.convert.join.noconditionaltask.size=268435000
 
 ### Performance Plan
@@ -60,14 +54,7 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 	yarn.app.mapreduce.am.resource.mb=3072
 	yarn.app.mapreduce.am.command-opts=-Xmx2048m
 	
-#### tez-site.xml	
-	tez.am.resource.memory.mb=3072
-	tez.am.java.opts=-Xmx2048m
-	tez.runtime.io.sort.mb=1024
-	
 #### hive-site.xml	
-	hive.tez.container.size=3072
-	hive.tez.java.opts=-Xmx2048m
 	hive.auto.convert.join.noconditionaltask.size=671088000
 
 ## Services
