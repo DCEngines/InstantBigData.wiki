@@ -1,5 +1,6 @@
 # Cloudera CDH 
-CDH package consists of a cluster of 4 containers on a host(Servicehost). Cloudera server is running on one container(cm.ibd) and Cloudera agents are running on all the container(cm.ibd, sn1.ibd, sn2.ibd, and sn3.ibd). One can manage the container(s) on [CMUI](https://github.com/DCEngines/InstantBigData/wiki/cmui).Nginx service is running on the ibd_nginx container for a container name,container ip resolution,this container is usefull to get the access of WEB UIs running inside the container from the user's browser.All Containers are part of an Overlay network called **ibd**.
+CDH package consists of a cluster of 4 containers on a host(Servicehost). Cloudera server is running on one container(cm.ibd) and Cloudera agents are running on all the container(cm.ibd, sn1.ibd, sn2.ibd, and sn3.ibd). One can manage the container(s) on [CMUI](https://github.com/DCEngines/InstantBigData/wiki/cmui).
+Nginx service is running on the ibd_nginx container for a container name,container ip resolution,this container is usefull to get the access of WEB UIs running inside the container from the user's browser.All Containers are part of an Overlay network called **ibd**.
 
 Servicehost is part of docker swarm cluster and further one can add a more additional host(s) to docker swarm with Cloudera agent container running on the new host. Additional host's container is part of the **ibd** network, enabling the user to add the container to the Cloudera Cluster using Cloudera Manager(CM) UI.
 
