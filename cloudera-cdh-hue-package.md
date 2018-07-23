@@ -1,5 +1,7 @@
 # Cloudera CDH Hue
-CDH Hue package consists of a cluster of 4 containers on a host(Servicehost). Cloudera server is running on one container(cm.ibd) and Cloudera agents are running on all the container(cm.ibd, sn1.ibd, sn2.ibd, and sn3.ibd). One can manage the container(s) on [CMUI](https://github.com/DCEngines/InstantBigData/wiki/cmui). Nginx container(ibd_nginx) is also running on the host to manage the container hostname resolution. Containers are part of an Overlay network called **ibd**.
+CDH Hue package consists of a cluster of 4 containers on a host(Servicehost). Cloudera server is running on one container(cm.ibd) and Cloudera agents are running on all the container(cm.ibd, sn1.ibd, sn2.ibd, and sn3.ibd). One can manage the container(s) on [CMUI](https://github.com/DCEngines/InstantBigData/wiki/cmui).
+
+Nginx service is running on the ibd_nginx container for a container name,container ip resolution,this container is usefull to get the access of WEB UIs running inside the container from the user's browser.All Containers are part of an Overlay network called **ibd**.
 
 Servicehost is part of docker swarm cluster and further one can add a more additional host(s) to docker swarm with Cloudera agent container running on the new host. Additional host's container is part of the **ibd** network, enabling the user to add the container to the Cloudera Cluster using Cloudera Manager(CM) UI.
 
@@ -7,7 +9,7 @@ Servicehost is part of docker swarm cluster and further one can add a more addit
 
 The user can add maximum 5 additional hosts to docker swarm and can add maximum 5 additional containers to the Cluster from CMUI. 
 
-##### Note: User make sure each container has unique name. If two containers are with same name, it will be difficult to docker to dns to those containers.
+##### Note: User should make sure that each container has unique name in a cluster. If two containers has the same name,then the docker DNS can't uniquely identify the container host.
 
 ## /etc/hosts Configuration
 User's host should have entries in **/etc/hosts** file to work Cloudera web UI properly :
