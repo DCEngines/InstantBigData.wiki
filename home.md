@@ -8,7 +8,7 @@ InstantBigData software consists of two major components:
 Each Big Data package is in containerized form. For those who are new to containers, it's an operating-system-level virtualization method. Containers have self-contained execution environments—with their own, isolated CPU, memory, block I/O, and network resources—that shares the kernel of the host operating system. Since the kernel of the host operating system is shared, containers are lightweight compared to VMs. For more details about Docker containers, please visit https://docs.docker.com/
 
 * #### Container Management UI(CMUI) ####
-CMUI is an easy to use Docker container management web UI. The web UI allows user to view, manage and administer containers and networks.
+CMUI is an easy to use Docker container management web UI. The web UI allows a user to view, manage and administer containers and networks.
 
 ## Packages
 Currently, we offer 5 packages:
