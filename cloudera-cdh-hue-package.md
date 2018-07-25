@@ -84,5 +84,5 @@ There are two offering for Cloudera CDH:
 ## Additional Host Resource
 New Host consist of
 * Storage : 250GB
-* RAM     : 4GB
+* RAM     : 6GB
 * Cores   : 2
