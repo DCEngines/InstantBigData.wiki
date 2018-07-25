@@ -97,9 +97,9 @@ There are two offering for Cloudera CDH:
 There are two offering for Cloudera CDH additional new host:
 1. Basic Plan consist of
    * Storage : 500GB
-   * RAM     : 4GB
+   * RAM     : 6GB
    * Cores   : 2
 2. Performance Plan consist of
    * Storage : 1TB
-   * RAM     : 4GB
+   * RAM     : 6GB
    * Cores   : 2
