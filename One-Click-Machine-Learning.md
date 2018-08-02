@@ -1,3 +1,9 @@
+Once click machine learning package consists of 1 container running on a host(Servicehost).User can manage the container(s) on CMUI.
+
+Nginx service is running on the ibd_nginx container for a container name,container ip resolution,this container is usefull to get the access of WEB UIs running inside the container from the user's browser.All Containers are part of an Overlay network called ibd.
+
+Servicehost is part of docker swarm cluster
+
 ## One-Click Machine Learning
 The One-Click Machine Learning app template supports all the popular machine learning frameworks allowing you to define models and then train them. 
 * Build on Ubuntu:16.04, this app template comes pre-configured with:
