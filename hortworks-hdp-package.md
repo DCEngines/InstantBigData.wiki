@@ -117,9 +117,9 @@ There are two offering for HDP:
 There are two offering for HDP additional new host:
 1. Basic Plan consist of
    * Storage : 500GB
-   * RAM     : 2GB
+   * RAM     : 4GB
    * Cores   : 2
 2. Performance Plan consist of
    * Storage : 1TB
-   * RAM     : 2GB
+   * RAM     : 4GB
    * Cores   : 2
