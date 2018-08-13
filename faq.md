@@ -105,7 +105,7 @@ One can access services by going into the container using ssh. On Container sect
 sh> ssh root@<services_host_ip> -p 7777
 ```
 
-### Q) What are the Resource Plans for Hortwork HDP and Cloudera CDH packages?
+### Q) What are the Resource Plans for Hortwork HDP package?
 * For ServiceHost, there are two offering 
   1. On Basic Plan, Servicehost consist of
      * Storage : 500GB
@@ -118,14 +118,34 @@ sh> ssh root@<services_host_ip> -p 7777
 * For additional new host, there are two offering
   1. Basic Plan consist of
      * Storage : 500GB
-     * RAM : 2GB
+     * RAM : 4GB
      * Cores : 2
   2. Performance Plan consist of
      * Storage : 1TB
-     * RAM : 2GB
+     * RAM : 4GB
+     * Cores : 2
+
+### Q) What are the Resource Plans for Cloudera CDH package?
+* For ServiceHost, there are two offering 
+  1. On Basic Plan, Servicehost consist of
+     * Storage : 500GB
+     * RAM : 64GB
+     * Cores : 16
+  2. On Performance Plan, Servicehost consist of
+     * Storage : 1TB
+     * RAM : 128GB
+     * Cores : 32
+* For additional new host, there are two offering
+  1. Basic Plan consist of
+     * Storage : 500GB
+     * RAM : 6GB
+     * Cores : 2
+  2. Performance Plan consist of
+     * Storage : 1TB
+     * RAM : 6GB
      * Cores : 2
     
-### Q) What are the Resource Plans for Hortwork HDP Spark2, HDP Hive, and Cloudera CDH Hue packages?
+### Q) What are the Resource Plans for Hortwork HDP Spark2 and HDP Hive packages?
 * Searvicehost, there are two offering
   1. Basic Plan consist of
      * Storage : 250GB
@@ -137,7 +157,22 @@ sh> ssh root@<services_host_ip> -p 7777
      * Cores : 16
 * Additional New Host consist of
   * Storage : 250GB
-  * RAM : 2GB
+  * RAM : 4GB
+  * Cores : 2
+
+### Q) What are the Resource Plan for Cloudera CDH Hue package?
+* Searvicehost, there are two offering
+  1. Basic Plan consist of
+     * Storage : 250GB
+     * RAM : 32GB
+     * Cores : 8
+  2. Performance Plan consist of
+     * Storage : 250GB
+     * RAM : 64GB
+     * Cores : 16
+* Additional New Host consist of
+  * Storage : 250GB
+  * RAM : 6GB
   * Cores : 2
 
 ### Q) What is the provisioning time of InstantBigData packages?
