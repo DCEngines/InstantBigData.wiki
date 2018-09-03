@@ -16,7 +16,7 @@ User's host should have entries in **/etc/hosts** file to work Cloudera web UI p
 ```sh
 <Servicehost_IP>  cm.ibd sn1.ibd sn2.ibd sn3.ibd
  ```
-If the user adds new container through CMUI(ADD Container feature) and if services inside the container has a WEB UI , then the user has to make the entry in /etc/hosts file for this newly added container , the format is as below:
+If the user adds new container through CMUI(ADD Container feature) and if services inside the container has a WEB UI , then the user has to make the entry in /etc/hosts file for this newly added container.This is required for a nginx reverse proxy .The format is as below::
 ```sh
 <Servicehost_IP>    as.ibd ag1.ibd ag2.ibd ag3.ibd <container_host_name>
 ```  
