@@ -1,6 +1,6 @@
 # Container Details
 
-![CMUI Container Details Image](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/container-details.png)
+![CMUI Container Details Image](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/Container%20details%20updated.png)
 
 One can click to any container on the Containers List, get details of a container and can perform additional operations. 
 
