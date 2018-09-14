@@ -12,7 +12,7 @@ This section provides the list of containers showing container’s information s
           Password : root@123
           
 
-![CMUI Containers Image](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/containers.png)
+![CMUI Containers Image](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/Containers_updated.png)
 
 Apart from above description, it also provides some action buttons:
 
