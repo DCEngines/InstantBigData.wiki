@@ -97,6 +97,13 @@ In order to login CMUI, use below credential:
 
           Password : admin@123
 
+### Q) What is host Credential?
+In order to login to host, use below credential:
+          
+          User : root
+
+          Password : root@123
+
 ### Q) How do I access different services(or container)?
 One can access services by going into the container using ssh. On Container section in CMUI, one get the ssh details for each container and run ssh from the local shell and use `root:root@123` credentials.
 
