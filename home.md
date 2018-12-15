@@ -14,9 +14,8 @@ CMUI is an easy to use Docker container management web UI. The web UI allows a u
 Currently, we offer 5 packages:
 1. [Cloudera CDH](https://github.com/DCEngines/InstantBigData/wiki/cloudera-cdh-package)
 2. [Hortworks HDP](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-package)
-3. [Cloudera CDH Hue](https://github.com/DCEngines/InstantBigData/wiki/cloudera-cdh-hue-package)
-4. [Hortworks HDP Spark2](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-spark2-package)
-5. [Hortworks HDP Hive](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-hive-package)
+3. [Hortworks HDP Spark2](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-spark2-package)
+4. [Hortworks HDP Hive](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-hive-package)
 
 ## Dataset
 > TBD
