@@ -10,8 +10,8 @@ HDP package consists of a cluster of 4 containers on a host(Servicehost). Ambari
  
 For more about the package, refer to [InstantBigData wiki](https://github.com/DCEngines/InstantBigData/wiki).
 
-### Q) What `/etc/hosts` configuration to be done when additional host is added?
-If the user adds additional host, a container is also present on that host to be added to container cluster. The user has to make the entry in /etc/hosts file for this newly added container to access web ui running on that container, the format is as below:
+### Q) What `/etc/hosts` configuration to be done when additional container is added?
+If the user adds additional container,the user has to make the entry in /etc/hosts file for this newly added container to access web ui running on that container, the format is as below:
 ```sh
 <Servicehost_IP>    as.ibd ag1.ibd ag2.ibd ag3.ibd <container_host_name>
 ```
@@ -19,7 +19,7 @@ If the user adds additional host, a container is also present on that host to be
 ### Q) What is Container Management UI and its features? 
 CM-ui is an easy to use docker container management UI. The web UI allows user to manage and administer Docker containers.
 
-### Q) Which services come pre-configured with the Hortworks HDP package?
+### Q) Which services come pre-configured with the Hortworks HDP 2.6.1.5 package?
 | Service |  Version |  
 | --- | --- |
 | HDFS | 2.7.3 |
@@ -39,7 +39,7 @@ CM-ui is an easy to use docker container management UI. The web UI allows user t
 | Mahout | 0.9.0 |
 | MongoDB | 3.2 |
 
-### Q) Which services come pre-configured with the Hortworks HDP Spark2 package?
+### Q) Which services come pre-configured with the Hortworks HDP 2.6.1.5 Spark2 package?
 | Service | Version |
 | --- | --- |
 | HDFS | 2.7.3 |
@@ -56,7 +56,7 @@ CM-ui is an easy to use docker container management UI. The web UI allows user t
 | Zeppelin Notebook | 0.7.3 |
 
 
-### Q) Which services come pre-configured with the Hortworks HDP Hive package?
+### Q) Which services come pre-configured with the Hortworks HDP 2.6.1.5 Hive package?
 | Service | Version |
 | --- | --- |
 | HDFS | 2.7.3 |
@@ -67,7 +67,7 @@ CM-ui is an easy to use docker container management UI. The web UI allows user t
 | Pig | 0.16.0 |
 | ZooKeeper | 3.4.6 |
 
-### Q) Which services come pre-configured with the Cloudera CDH package?
+### Q) Which services come pre-configured with the Cloudera CDH 5.14 package?
 | Service | Version |
 | --- | --- |
 | HBASE | 1.2.0 |
@@ -76,17 +76,6 @@ CM-ui is an easy to use docker container management UI. The web UI allows user t
 | HUE | 3.9.0 |
 | OOZIE | 4.1.0 |
 | SPARK | 1.6.0|
-| YARN | 2.6.0 |
-| ZOOKEEPER | 3.4.5 |
-
-### Q) Which services come pre-configured with the Cloudera CDH Hue package?
-| Service | Version |
-| --- | --- |
-| HBASE | 1.2.0 |
-| HDFS | 2.6.0 | 
-| HIVE | 1.1.0 |
-| HUE | 3.9.0 |
-| OOZIE | 4.1.0 |
 | YARN | 2.6.0 |
 | ZOOKEEPER | 3.4.5 |
 
@@ -107,12 +96,12 @@ In order to login to host, use below credential:
 ### Q) How do I access different services(or container)?
 One can access services by going into the container using ssh. On Container section in CMUI, one get the ssh details for each container and run ssh from the local shell and use `root:root@123` credentials.
 
-**For Example**: one can access Kafka container bash by ssh-ing into container as:
+**For Example**: one can access a container bash by ssh-ing into container as:
 ```sh    
-sh> ssh root@<services_host_ip> -p 7777
+sh> ssh root@<services_host_ip> -p <port>
 ```
 
-### Q) What are the Resource Plans for Hortwork HDP package?
+### Q) What are the Resource Plans for Hortwork HDP 2.6.1.5 package?
 * For ServiceHost, there are two offering 
   1. On Basic Plan, Servicehost consist of
      * Storage : 500GB
@@ -122,17 +111,8 @@ sh> ssh root@<services_host_ip> -p 7777
      * Storage : 1TB
      * RAM : 128GB
      * Cores : 32
-* For additional new host, there are two offering
-  1. Basic Plan consist of
-     * Storage : 500GB
-     * RAM : 4GB
-     * Cores : 2
-  2. Performance Plan consist of
-     * Storage : 1TB
-     * RAM : 4GB
-     * Cores : 2
 
-### Q) What are the Resource Plans for Cloudera CDH package?
+### Q) What are the Resource Plans for Cloudera CDH 5.14 package?
 * For ServiceHost, there are two offering 
   1. On Basic Plan, Servicehost consist of
      * Storage : 500GB
@@ -142,17 +122,8 @@ sh> ssh root@<services_host_ip> -p 7777
      * Storage : 1TB
      * RAM : 128GB
      * Cores : 32
-* For additional new host, there are two offering
-  1. Basic Plan consist of
-     * Storage : 500GB
-     * RAM : 6GB
-     * Cores : 2
-  2. Performance Plan consist of
-     * Storage : 1TB
-     * RAM : 6GB
-     * Cores : 2
     
-### Q) What are the Resource Plans for Hortwork HDP Spark2 and HDP Hive packages?
+### Q) What are the Resource Plans for Hortwork HDP 2.6.1.5 Spark2 and HDP 2.6.1.5 Hive packages?
 * Searvicehost, there are two offering
   1. Basic Plan consist of
      * Storage : 250GB
@@ -162,31 +133,12 @@ sh> ssh root@<services_host_ip> -p 7777
      * Storage : 250GB
      * RAM : 64GB
      * Cores : 16
-* Additional New Host consist of
-  * Storage : 250GB
-  * RAM : 4GB
-  * Cores : 2
-
-### Q) What are the Resource Plan for Cloudera CDH Hue package?
-* Searvicehost, there are two offering
-  1. Basic Plan consist of
-     * Storage : 250GB
-     * RAM : 32GB
-     * Cores : 8
-  2. Performance Plan consist of
-     * Storage : 250GB
-     * RAM : 64GB
-     * Cores : 16
-* Additional New Host consist of
-  * Storage : 250GB
-  * RAM : 6GB
-  * Cores : 2
 
 ### Q) What is the provisioning time of InstantBigData packages?
 5 to 10 minutes time. The cluster comes pre-deployed, pre-configured. 
 
 ### Q) Where are the Sample Applications? How do I run them?
-> TBD
+There are few [sample apps](https://github.com/DCEngines/InstantBigData) available as part of the package. Each sample app has README that describes the app in detail.
   
 ### Q) Why is InstantBigData is built on Docker containers?
 For those who are new to containers, it's an operating-system-level virtualization method. Containers have self-contained execution environments-- with their own, isolated CPU, memory, block I/O, and network resources--that share the kernel of the host operating system. Since the kernel of the host operating system is shared, containers are lightweight compared to virtual machines. Each service runs as an isolated Linux system on the docker host. Containers make the cluster deployment and management much easy and hassle-free. For more details about docker container, please visit https://docs.docker.com/
@@ -198,6 +150,7 @@ Following are the support resources: -
 * Sample Applications 
 * Videos
 * Slack Group
+* Support Mail
 
 For more, please visit [InstantBigData wiki](https://github.com/DCEngines/InstantBigData/wiki).
 
@@ -220,11 +173,6 @@ Once a container is stopped, one cannot access the container and service that wa
 CMUI provide the ssh details for each container. One can ssh into the container by running following command:
 ```sh
     sh> ssh root@<services_host_ip> -p <container-ssh-port>
-```
-
-**For Example**: one can access Kafka container bash by ssh-ing into container as:
-```sh 
-sh> ssh root@<services_host_ip> -p 7777
 ```
 #### Note: Ssh credentials for all containers are same:
            userName: root
@@ -260,11 +208,11 @@ Ideally, you should only run the services you require. This would avoid resource
 ### Q) How to add new container to cluster ?
 Go to `Contianers` section in CMUI. CLick the `Add Container` button. It will ask for `name` for the new container and after clicking the `Deploy the Container`, it will create new container which one can add to the cluster from the Cluster Manager(CDH or HDP).
 
-##### Note: User can add maximum 5 additional containers to the Cluster from CMUI.
-
-### Q) How many additional new host cane be added?
-The user can add maximum 5 additional hosts to docker swarm and can add maximum 5 additional containers to the Cluster from CMUI.
+##### Note:User should make sure that each container has unique name in a cluster. If two containers has the same name,then the docker DNS can't uniquely identify the container host.
 
 ### Q) Why container's names should be unique in the cluster?
 If two containers are with same name, it will be difficult to docker to dns to those containers.
+
+### Q) What kind of technical support does InstantBigData provide?
+The clusters provided are provisioned within 5-10 minute and come pre-installed, pre-confgured. Hence, you can start using the cluster the moment its provisioned and started. In case you need technical support, you can ask for help at InstantBigData slack or at our support mail id ([Ask fro help](https://github.com/DCEngines/InstantBigData/wiki#ask-for-help)). Our support is limited to issues such as inability to access a cluster or problems during the provisioning of a cluster. We do not provide technical support for BigData Tools like CDH, HDP or Hadoop softwares.
 
