@@ -44,7 +44,7 @@ Click the Service view link provided in CMUI to go to HDP Manager UI or CDH Mana
 
 ## 7. Access User Workstation
 User Workstation is additional host provided to the user besides Servicehost where one can put its apps or datasets apart from the dataset provided by InstantBigData(Yeah! we are also providing some datasets).
-One can access the workstation by ssh-ing into Work node.
+One can access the workstation by ssh.
 ```sh
 sh> ssh root@<work_node_ip> -p 22
 ``` 
