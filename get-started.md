@@ -42,9 +42,9 @@ Click the Service view link provided in CMUI to go to HDP Manager UI or CDH Mana
 
 ![CMUI Service View Image](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/service-view.png)
 
-## 7. Access Work node
-Work Node is additional host provided to the user beside Servicehost where one can put its apps or datasets apart from the dataset provided by InstantBigData(Yeah! we are also providing some datasets).
-One can access the Work node by ssh-ing into Work node.
+## 7. Access User Workstation
+User Workstation is additional host provided to the user besides Servicehost where one can put its apps or datasets apart from the dataset provided by InstantBigData(Yeah! we are also providing some datasets).
+One can access the workstation by ssh-ing into Work node.
 ```sh
 sh> ssh root@<work_node_ip> -p 22
 ``` 
