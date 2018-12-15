@@ -4,4 +4,4 @@ There are few [sample apps](https://github.com/DCEngines/InstantBigData) availab
 git clone https://github.com/DCEngines/InstantBigData.git
 ``` 
 
-Each example has README that describes the example in detail.
+Each sample app has README that describes the app in detail.
