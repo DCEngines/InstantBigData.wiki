@@ -11,7 +11,7 @@ Each Big Data package is in containerized form. For those who are new to contain
 CMUI is an easy to use Docker container management web UI. The web UI allows a user to view, manage and administer docker containers and networks.
 
 ## Packages
-Currently, we offer 5 packages:
+Currently, we offer 4 packages:
 1. [Cloudera CDH](https://github.com/DCEngines/InstantBigData/wiki/cloudera-cdh-package)
 2. [Hortworks HDP](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-package)
 3. [Hortworks HDP Spark2](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-spark2-package)
