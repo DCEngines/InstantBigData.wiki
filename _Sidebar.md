@@ -2,6 +2,8 @@
 
 * [How to Access InstantBigData via VPN](https://github.com/DCEngines/InstantBigData/wiki/vpn)
 
+* [Get Started](https://github.com/DCEngines/InstantBigData/wiki/get-started)
+
 * [Frequently Asked Questions](https://github.com/DCEngines/InstantBigData/wiki/faq)
   
 * **User's Guide**
@@ -20,3 +22,5 @@
     * [Node details](https://github.com/DCEngines/InstantBigData/wiki/cmui-node-details) 
 
 * [Sample Applications](https://github.com/DCEngines/InstantBigData/wiki/sample-apps)
+
+* [Videos](https://github.com/DCEngines/InstantBigData/wiki/videos)
