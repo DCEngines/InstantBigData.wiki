@@ -10,14 +10,14 @@ HDP package consists of a cluster of 4 containers on a host(Servicehost). Ambari
  
 For more about the package, refer to [InstantBigData wiki](https://github.com/DCEngines/InstantBigData/wiki).
 
-### Q) What `/etc/hosts` configuration to be done when additional container is added?
-If the user adds additional container,the user has to make the entry in /etc/hosts file for this newly added container to access web ui running on that container, the format is as below:
+### Q) What `/etc/hosts` configuration to be done when an additional container is added?
+If the user adds an additional container, the user has to make the entry in /etc/hosts file for this newly added container to access web UI running on that container, the format is as below:
 ```sh
 <Servicehost_IP>    as.ibd ag1.ibd ag2.ibd ag3.ibd <container_host_name>
 ```
 
-### Q) What is Container Management UI and its features? 
-CM-ui is an easy to use docker container management UI. The web UI allows user to manage and administer Docker containers.
+### Q) What are Container Management UI and its features? 
+CM-UI is an easy to use docker container management UI. The web UI allows the user to manage and administer Docker containers.
 
 ### Q) Which services come pre-configured with the Hortworks HDP 2.6.1.5 package?
 | Service |  Version |  
@@ -85,13 +85,6 @@ In order to login CMUI, use below credential:
           User : admin
 
           Password : admin@123
-
-### Q) What is host Credential?
-In order to login to host, use below credential:
-          
-          User : root
-
-          Password : root@123
 
 ### Q) How do I access different services(or container)?
 One can access services by going into the container using ssh. On Container section in CMUI, one get the ssh details for each container and run ssh from the local shell and use `root:root@123` credentials.
@@ -214,5 +207,5 @@ Go to `Contianers` section in CMUI. CLick the `Add Container` button. It will as
 If two containers are with same name, it will be difficult to docker to dns to those containers.
 
 ### Q) What kind of technical support does InstantBigData provide?
-The clusters provided are provisioned within 5-10 minute and come pre-installed, pre-confgured. Hence, you can start using the cluster the moment its provisioned and started. In case you need technical support, you can ask for help at InstantBigData slack or at our support mail id ([Ask fro help](https://github.com/DCEngines/InstantBigData/wiki#ask-for-help)). Our support is limited to issues such as inability to access a cluster or problems during the provisioning of a cluster. We do not provide technical support for BigData Tools like CDH, HDP or Hadoop softwares.
+The clusters provided are provisioned within 5-10 minutes and come pre-confgured. You can start using the cluster the moment its provisioned and started. In case you need technical support, you can ask for help at InstantBigData slack or at our support mail id ([Ask for help](https://github.com/DCEngines/InstantBigData/wiki#ask-for-help)). Our support is limited to issues such as inability to access a cluster or problems during the provisioning of a cluster. We do not provide technical support for BigData Tools like CDH, HDP or Hadoop software(s).
 
