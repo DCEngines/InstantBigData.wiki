@@ -8,7 +8,6 @@
   * Packages
     * [Cloudera CDH](https://github.com/DCEngines/InstantBigData/wiki/cloudera-cdh-package)
     * [Hortworks HDP](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-package)
-    * [Cloudera CDH Hue](https://github.com/DCEngines/InstantBigData/wiki/cloudera-cdh-hue-package)
     * [Hortworks HDP Spark2](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-spark2-package)
     * [Hortworks HDP Hive](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-hive-package)
   * [CMUI](https://github.com/DCEngines/InstantBigData/wiki/cmui)
