@@ -33,8 +33,6 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 	yarn.scheduler.maximum-allocation-mb=12288
 	yarn.nodemanager.resource.memory-mb=12288
 	yarn.app.mapreduce.am.resource.mb=3072
-	yarn.app.mapreduce.am.command-opts=-Xmx2048m
-	
 	
 #### hive-site.xml	
 	hive.auto.convert.join.noconditionaltask.size=671088000 
