@@ -17,9 +17,6 @@ Currently, we offer 4 packages:
 3. [Hortworks HDP 2.6.1.5 Spark2](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-spark2-package)
 4. [Hortworks HDP 2.6.1.5 Hive](https://github.com/DCEngines/InstantBigData/wiki/hortworks-hdp-hive-package)
 
-## Dataset
-> TBD
-
 ## Ask for Help
    If you run into any issues, 
    
