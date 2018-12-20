@@ -75,7 +75,7 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 	hive.auto.convert.join.noconditionaltask.size=1610612000
 
 #### spark-default.conf
-	spark.executor.memoryOverhead=3007.mb
+	spark.executor.memoryOverhead=3007mb
 	spark.executor.memory=18039mb
  
 ## Services
