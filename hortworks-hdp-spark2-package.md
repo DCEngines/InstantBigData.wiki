@@ -23,7 +23,7 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 ### Basic Plan
 #### mapred-site.xml	
 	mapreduce.map.memory.mb=1536
-	mapreduce.map.java.opts=-Xmx1024m
+	mapreduce.map.java.opts=-Xmx2048m
 	mapreduce.reduce.memory.mb=3072
 	mapreduce.reduce.java.opts=-Xmx2048m
 	mapreduce.task.io.sort.mb=512
