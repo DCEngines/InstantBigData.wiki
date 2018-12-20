@@ -23,9 +23,7 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 ### Basic Plan
 #### mapred-site.xml
 	mapreduce.map.memory.mb=3072
-	mapreduce.map.java.opts=-Xmx2048m
 	mapreduce.reduce.memory.mb=3072
-	mapreduce.reduce.java.opts=-Xmx2048m
 	mapreduce.task.io.sort.mb=1024
 	
 #### yarn-site.xml	
@@ -44,9 +42,7 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 ### Performance Plan
 #### mapred-site.xml
 	mapreduce.map.memory.mb=7168
-	mapreduce.map.java.opts=-Xmx5120m
 	mapreduce.reduce.memory.mb=7168
-	mapreduce.reduce.java.opts=-Xmx5120m
 	mapreduce.task.io.sort.mb=1792
 	
 #### yarn-site.xml	
