@@ -20,7 +20,7 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 ```  
 
 ## CDH Configuration Details
-### Basic Plan
+### Silver Plan
 #### mapred-site.xml
 	mapreduce.map.memory.mb=3072
 	mapreduce.reduce.memory.mb=3072
@@ -39,7 +39,7 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 	spark.yarn.executor.memoryOverhead=1228mb
 	spark.executor.memory=7332mb       
 
-### Performance Plan
+### Gold Plan
 #### mapred-site.xml
 	mapreduce.map.memory.mb=7168
 	mapreduce.reduce.memory.mb=7168
@@ -73,12 +73,22 @@ Following are the services provided in the Cloudera CDH Cluster:
 | ZOOKEEPER | 3.4.5 |
 
 ## Servicehost Resource
-There are two offering for Cloudera CDH:
-1. On Basic Plan, Servicehost consist of
-   * Storage : 500GB
+There are four offering for Cloudera CDH:
+### General Clusters
+1. On Silver Plan, Servicehost consist of
+   * Storage : 250GB
    * RAM     : 64GB
    * Cores   : 16
-2. On Performance Plan, Servicehost consist of
+2. On Gold Plan, Servicehost consist of
+   * Storage : 500TB
+   * RAM     : 128GB
+   * Cores   : 32
+### Extra Storage Clusters
+1. On Silver Plan, Servicehost consist of
    * Storage : 1TB
+   * RAM     : 64GB
+   * Cores   : 16
+2. On Gold Plan, Servicehost consist of
+   * Storage : 2TB
    * RAM     : 128GB
    * Cores   : 32
