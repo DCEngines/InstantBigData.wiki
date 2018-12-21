@@ -4,7 +4,7 @@ Nginx service is running on the ibd_nginx container for a container name,contain
 
 Further one can add more additional Ambari agent container running on the Servicehost (for more check [Containers section](https://github.com/DCEngines/InstantBigData/wiki/cmui-containers)). Additional container is part of the **ibd** network, enabling the user to add the container to the HDP Cluster using HDP Amabri Manager(AM) UI.
 
-![HDP Architecture Image](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/hdp-arch.png)
+![HDP Architecture Image](https://github.com/DCEngines/InstantBigData/blob/master/wiki_resource/images/hdp-arch.png)
 
 ##### Note:User should make sure that each container has unique name in a cluster. If two containers has the same name,then the docker DNS can't uniquely identify the container host.
 
