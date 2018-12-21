@@ -40,7 +40,7 @@ sh> ssh root@<service_host_ip> -p <port>
 ## 6. Access Service Manager UI
 Click the Service view link provided in CMUI to go to HDP Manager UI or CDH Manager UI.
 
-![CMUI Service View Image](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/service-view.png)
+![CMUI Service View Image](https://github.com/DCEngines/InstantBigData/blob/master/wiki_resource/images/service-view.png)
 
 ## 7. Access User Workstation
 User Workstation is additional host provided to the user besides Servicehost where one can put its apps or datasets apart from the dataset provided by InstantBigData(Yeah! we are also providing some datasets).
