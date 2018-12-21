@@ -80,7 +80,7 @@ There are four offering for Cloudera CDH:
    * RAM     : 64GB
    * Cores   : 16
 2. On Gold Plan, Servicehost consist of
-   * Storage : 500TB
+   * Storage : 500GB
    * RAM     : 128GB
    * Cores   : 32
 ### Extra Storage Clusters
