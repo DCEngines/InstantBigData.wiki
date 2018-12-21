@@ -20,7 +20,7 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 <Servicehost_IP>    as.ibd ag1.ibd ag2.ibd ag3.ibd <container_host_name>
 ```  
 ## HDP Spark2 Configuration Details
-### Basic Plan
+### Silver Plan
 #### mapred-site.xml	
 	mapreduce.map.memory.mb=1536
 	mapreduce.map.java.opts=-Xmx2048m
@@ -46,7 +46,7 @@ If the user adds new container through CMUI(ADD Container feature) and if servic
 	hive.tez.java.opts=-Xmx1024m
 	hive.auto.convert.join.noconditionaltask.size=268435000
 
-### Performance Plan
+### Gold Plan
 #### mapred-site.xml	
 	mapreduce.map.memory.mb=3584
 	mapreduce.map.java.opts=-Xmx2560m
@@ -86,11 +86,21 @@ Following are the services provided in the HDP Cluster:
 
 ## Servicehost Resource
 There are two offering for HDP:
-1. On Basic Plan, Servicehost consist of
-   * Storage : 250GB
+### General Clusters
+1. On Silver Plan, Servicehost consist of
+   * Storage : 100GB
    * RAM     : 32GB
    * Cores   : 8
-2. On Performance Plan, Servicehost consist of
+2. On Gold Plan, Servicehost consist of
    * Storage : 250GB
+   * RAM     : 64GB
+   * Cores   : 16
+### Extra Storage Clusters
+1. On Silver Plan, Servicehost consist of
+   * Storage : 500GB
+   * RAM     : 32GB
+   * Cores   : 8
+2. On Gold Plan, Servicehost consist of
+   * Storage : 1TB
    * RAM     : 64GB
    * Cores   : 16
