@@ -1,5 +1,5 @@
 # InstantBigData Datasets
-15GB datasets are provided to work upon. Location of these datasets are:
+15GB datasets are provided on User Workstation host. Location of these datasets are:
 
      /Desktop/Datasets
 
