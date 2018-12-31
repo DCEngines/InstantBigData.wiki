@@ -210,12 +210,11 @@ If two containers are with same name, it will be difficult to docker to dns to t
 The clusters provided are provisioned within 5-10 minutes and come pre-confgured. You can start using the cluster the moment its provisioned and started. In case you need technical support, you can ask for help at InstantBigData slack or at our support mail id ([Ask for help](https://github.com/DCEngines/InstantBigData/wiki#ask-for-help)). Our support is limited to issues such as inability to access a cluster or problems during the provisioning of a cluster. We do not provide technical support for BigData Tools like CDH, HDP or Hadoop software(s).
 
 ### Q) How to access the cluster (i.e stack) from a remote host?
-Pull the code from a https://github.com/DCEngines/InstantBigData.Go to "InstantBigData" And execute the following command to start the container on a workstation/landing VM.The user has to access the cluster from a landing VM container only.
+Pull the code from a https://github.com/DCEngines/InstantBigData. Go to "InstantBigData" And execute the following command to start the container on a workstation/landing VM. The user has to access the cluster from a landing VM container only.
 Command: "./InstantBigData/SetUpWorkstationConainer.sh /root/Workstation 10.0.7.49 23"
-Command Format:./InstantBigData/SetUpWorkstationConainer.sh <user directory path> <ssh port number> .
-<user directory path> = This is the path on a landing VM which user wants to access inside the container,this location contains the user specific data like his scripts.  
-<ssh port number>= This will be the mapped port number for the 22 port of a container,this port number can be used to login into the workstation container.After creating the container succesfully ,it prints the command to ssh inside the container as below:
+Command Format: ./InstantBigData/SetUpWorkstationConainer.sh <user directory path> <ssh port number> .
+<user directory path> = This is the path on a landing VM which user wants to access inside the container,this location contains the user specific data like his scripts .  
+<ssh port number>= This will be the mapped port number for the 22 port of a container,this port number can be used to login into the workstation container.After creating the container succesfully ,it prints the command to ssh inside the container as below :
 ssh -p 23 root@$192.168.1.2
 Password is root@123
-IBD Dataset will be accessible at "/root/datasets" this path inside a container.
-
+IBD Dataset will be accessible at "/root/datasets" this path inside a container .
