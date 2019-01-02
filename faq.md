@@ -222,6 +222,9 @@ ssh_port_number: This will be the mapped port number for the 22 port of a contai
 
 used to login into the workstation container. 
 After creating the container successfully, it prints the  command to ssh inside the container as below :
+
 ssh -p 23 root@$192.168.1.2
+
 Password is root@123
+
 IBD Dataset will be accessible at "/root/datasets" this path inside a container.
