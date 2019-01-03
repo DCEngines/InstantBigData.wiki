@@ -1,23 +1,33 @@
 # FAQ
 
 ### Q) What is InstantBigData?
-InstantBigData provides a container based Hadoop big data as a service. We provide single click install ability of popular Big Data Hadoop stacks such as Cloudera CDH and Hortonworks HDP in a Dockerized environment. It comes with an easy to use Container Management UI. A user can manage and administer containers without indulging with complex Docker CLIs. InstantBigData provides a Run-It-Yourself environment and comes with standard and pre-configured Hadoop libraries and packages. A user gets ready to run dev/test environment for doing ad-hoc big data analysis. A user can develop POC(Proof Of Concept) or simply start learning and experimenting with Hadoop.
+InstantBigData provides Hadoop big data as a service deployed using docker containers. We provide single click install ability for the most popular Big Data Hadoop stacks such as Cloudera CDH and Hortonworks HDP in a 'Dockerized' environment. It comes with an easy to use Container Management graphical user interface. A user can manage and administer containers without knowing Docker CLIs. InstantBigData provides a Run-It-Yourself environment and comes with standard, pre-configured Hadoop libraries and packages. The setup is ideal as dev/test environment,for doing quick POCs for learning and experimenting with Hadoop.
 
-Refer to [InstantBigData wiki](https://github.com/DCEngines/InstantBigData/wiki) for more information.
+Refer [InstantBigData wiki](https://github.com/DCEngines/InstantBigData/wiki) for more information.
 
-### Q) What all I get if I purchase Hortworks HDP package?
-HDP package consists of a cluster of 4 containers on a host(Servicehost). Ambari server is running on one container(as.ibd) and Ambari agents are running on all the container(as.ibd, ag1.ibd, ag2.ibd, and ag3.ibd). One can manage the container(s) on CMUI.
+### Q) What all I get with the Hortonworks (HDP) package?
+HDP package consists of a cluster of 4 containers on a single host aka Servicehost with Ambari server running on one of the containers (as.ibd) and Ambari agents on the rest (ag1.ibd, ag2.ibd, and ag3.ibd). One can manage the container(s) via portainer CMUI. In addition to this you also get a user workstation (additional host) which has pre-deployed sample big-data set. User can spawn a container on the user workstation, using the script provided, to access hadoop applications. 
  
-For more about the package, refer to [InstantBigData wiki](https://github.com/DCEngines/InstantBigData/wiki).
+For more information about the HDP package, refer to [InstantBigData wiki](https://github.com/DCEngines/InstantBigData/wiki).
 
-### Q) What `hosts file` configuration to be done when an additional container is added?
-If the user adds an additional container, the user has to make the entry in hosts file for this newly added container to access web UI running on that container, the format is as below:
+### Q) What all I get with the cloudera (CDH) package?
+Cloudera package(s) consists of a cluster of 4 containers running on the Servicehost. Cloudera server is running on one container(cm.ibd) and Cloudera agents are running on all the container(cm.ibd, sn1.ibd, sn2.ibd, and sn3.ibd). One can manage the container(s) on CMUI. In addition to this you also get a user workstation (additional host) which has pre-deployed sample big-data set. User can spawn a container on the user workstation, using the script provided, to access hadoop applications. 
+
+### Q) What are the /etc/hosts file entries to be added when an additional container is added?
+To resolve the container names, user needs to make corresponding entries in the local /etc/hosts file (on the client machine used to access hadoop cluster). As and when user adds more containers, hostname resolution entry for each newly added container must be added to the local /etc/hosts file. For eg. in case of HDP cluster, following entries must be added to the /etc/hosts file of the user machine.
 ```sh
 <Servicehost_IP>    as.ibd ag1.ibd ag2.ibd ag3.ibd <container_host_name>
 ```
+In case of CDH cluster, the /etc/hosts file must have following entry.
+```sh
+<Servicehost_IP>    cm.ibd sn1.ibd sn2.ibd sn3.ibd <container_host_name>
+```
 
-### Q) What are Container Management UI and its features? 
-CM-UI is an easy to use docker container management UI. The web UI allows the user to manage and administer Docker containers.
+### Q) What is the ServiceHost?
+ All IBD setups have hadoop services running as docker containers on a single server host. We call this server host as ServiceHost. For eg. in case of HDP, spark and Hive clusters the ServiceHost has 4 containers running (as.ibd, ag1.ibd, ag2.ibd, ag3.ibd). In case of CDH cluster, the containers are cm.ibd, sn1.ibd, sn2.ibd, sn3.ibd
+
+### Q) What is the Container Management UI ? 
+CM-UI is an easy to use docker container management UI. This web UI allows the user to manage and administer Docker containers.
 
 ### Q) Which services come pre-configured with the Hortworks HDP 2.6.1.5 package?
 | Service |  Version |  
@@ -79,88 +89,50 @@ CM-UI is an easy to use docker container management UI. The web UI allows the us
 | YARN | 2.6.0 |
 | ZOOKEEPER | 3.4.5 |
 
-### Q) What is CMUI Credential?
-In order to login CMUI, use below credential:
+### Q) What are the Credentials to access CM-UI (Portainer)?
           
           User : admin
 
           Password : admin@123
 
-### Q) How do I access different services(or container)?
-One can access services by going into the container using ssh. On Container section in CMUI, one get the ssh details for each container and run ssh from the local shell and use `root:root@123` credentials.
+### Q) How do I access different containers on the service host?
+Using ssh. On Container section in CMUI, one can get the ssh details for each container. Invoke ssh from the local shell and use `root:root@123` credentials.
 
-**For Example**: one can access a container bash by ssh-ing into container as:
+**For Example**: 
 ```sh    
 sh> ssh root@<services_host_ip> -p <port>
 ```
 
-### Q) What are the Resource Plans for Hortwork HDP 2.6.1.5 package?
-* For ServiceHost, there are two offering 
-  1. On Basic Plan, Servicehost consist of
-     * Storage : 500GB
-     * RAM : 64GB
-     * Cores : 16
-  2. On Performance Plan, Servicehost consist of
-     * Storage : 1TB
-     * RAM : 128GB
-     * Cores : 32
-
-### Q) What are the Resource Plans for Cloudera CDH 5.14 package?
-* For ServiceHost, there are two offering 
-  1. On Basic Plan, Servicehost consist of
-     * Storage : 500GB
-     * RAM : 64GB
-     * Cores : 16
-  2. On Performance Plan, Servicehost consist of
-     * Storage : 1TB
-     * RAM : 128GB
-     * Cores : 32
-    
-### Q) What are the Resource Plans for Hortwork HDP 2.6.1.5 Spark2 and HDP 2.6.1.5 Hive packages?
-* Searvicehost, there are two offering
-  1. Basic Plan consist of
-     * Storage : 250GB
-     * RAM : 32GB
-     * Cores : 8
-  2. Performance Plan consist of
-     * Storage : 250GB
-     * RAM : 64GB
-     * Cores : 16
-
 ### Q) What is the provisioning time of InstantBigData packages?
-5 to 10 minutes time. The cluster comes pre-deployed, pre-configured. 
+5 to 10 minutes. 
 
 ### Q) Where are the Sample Applications? How do I run them?
-There are few [sample apps](https://github.com/DCEngines/InstantBigData) available as part of the package. Each sample app has README that describes the app in detail.
+There are a few [sample apps](https://github.com/DCEngines/InstantBigData) available as part of the package. Each sample app has README that describes the app in detail.
   
 ### Q) Why is InstantBigData is built on Docker containers?
 For those who are new to containers, it's an operating-system-level virtualization method. Containers have self-contained execution environments-- with their own, isolated CPU, memory, block I/O, and network resources--that share the kernel of the host operating system. Since the kernel of the host operating system is shared, containers are lightweight compared to virtual machines. Each service runs as an isolated Linux system on the docker host. Containers make the cluster deployment and management much easy and hassle-free. For more details about docker container, please visit https://docs.docker.com/
 
+### Q) Are there any reference material available?
+We offer plenty of reading material, sample apps and videos
+* InstantBigData Wiki: https://github.com/DCEngines/InstantBigData/wiki
+* Sample Applications: https://github.com/DCEngines/InstantBigData  
 
-### Q) Are there any resources for support?
-Following are the support resources: -
-* InstantBigData Wiki
-* Sample Applications 
-* Videos
-* Slack Group
-* Support Mail
+For reporting infrastructure related issues please use our slack channel instantbigdata.slack.com or email us at support@instantbigdata.io
 
-For more, please visit [InstantBigData wiki](https://github.com/DCEngines/InstantBigData/wiki).
-
-### Q) How to resolve frequent disconnectivity of VPN?
-There can various reason for disconnectivity of VPN. Some of them are:
-1. If you are getting below message in the Openvpn logs
+### Q) My VPN client keeps getting disconnected. What should I do?
+There can be several reasons for VPN getting disconnected. 
+1. Open your openvpn log file, if you see below message in the openvpn client log
  
    `"openvpn [SV4ServerCert] Inactivity timeout (--ping-restart), restarting"`
    
-   That means network bandwidth is low so it is getting disconnected after the inactive timeout. For this issue,    increase the Keepalive parameters in the Openvpn client file(.ovpn file). Add below line in the Openvpn client file  
+   This means network bandwidth is low, hence the client connection gets disconnected after an inactivity timeout. To resolve this issue, simply increase the Keepalive parameter in the openvpn client file (File extension: .ovpn). Add below line in the Openvpn client file  
 
    > keepalive 60 600
 
-2. Running two Openvpn clients on the same machine. make sure the that you been connected with only one VPN.
+2. Running two openvpn clients on the same machine can also cause existing client connection to disconnect, hence ensure that you have only one VPN client active at a time.
 
-### Q) What happen when you stop/start a container?
-Once a container is stopped, one cannot access the container and service that was running inside it. But data stored in the earlier run will persist i.e, data won’t be lost when the container is stopped.
+### Q) If I stop the container or service host, does existing data get lost?
+We "persist" all cluster data so stopping a container or servicehost or user workstation doesnt result in any data loss.
  
 ### Q) How do I ssh into any container?
 CMUI provide the ssh details for each container. One can ssh into the container by running following command:
@@ -171,12 +143,9 @@ CMUI provide the ssh details for each container. One can ssh into the container 
            userName: root
            Password: root@123
 
-### Q) Why it takes some time to access the services after Start of the host(s)?
-After every restart, the system tries to start all containers and services inside containers. So it may take some time (4 or 5 min) to resume the services.
+### Q) If restarting the service host, do I have to manually start each individual container as well?
+After every restart, the system automatically restarts all containers and hadoop services. It may take some time though,4 or 5 min, for all containers to get restarted.
 
-### Q) What is Cloudera package(s) that InstantBigData is providing?
-Cloudera package(s) consists of a cluster of 4 containers on a host(Servicehost). Cloudera server is running on one container(cm.ibd) and Cloudera agents are running on all the container(cm.ibd, sn1.ibd, sn2.ibd, and sn3.ibd). One can manage the container(s) on CMUI. 
-One can also start additional services as separate containers apart from the services provided by Cloudera. To know more, check out the InstantBigData Wiki.
  
 ### Q) Why I am getting “java.lang.ClassNotFoundException:$iwC$” error in spark-shell?
 Spark applications normally send their compiled code as jar files to the executors. This way the function that you map is present on the executors. The situation is more tricky in spark-shell. It has to compile and broadcast the code for your every line interactively. There is not even a class you're operating inside. It creates these fake $$iwC$$ classes to solve this. Normally this works out well, but you may have hit a spark-shell bug.
@@ -194,37 +163,31 @@ But it is probably safest to implement your code as an application instead of ju
 Reference - https://stackoverflow.com/questions/34218114/why-the-map-function-of-sc-cassandratabletest-users-selectusername-ca
 
 ### Q) How to resolve resource crunch errors?
-You can lower the number of resources used by each service by going to the configuration tab and changing it no the Manager UI.
-
+You can lower the number of resources used by each service by going to the configuration tab and changing it in the cluster Manager UI (Ambari or ClouderaManager UI - as applicable).
 Ideally, you should only run the services you require. This would avoid resource crunch problems.
 
-### Q) How to add new container to cluster ?
-Go to `Contianers` section in CMUI. CLick the `Add Container` button. It will ask for `name` for the new container and after clicking the `Deploy the Container`, it will create new container which one can add to the cluster from the Cluster Manager(CDH or HDP).
+### Q) How to add a new container to the cluster to run new cluster "Roles"?
+Go to `Contianers` section in CMUI. Click the `Add Container` button. It will ask for `name` for the new container and after clicking the `Deploy the Container`, it will create the new container. Now add the container to the cluster from the Cluster Manager UI(Ambari or ClouderaManager).
 
-##### Note:User should make sure that each container has unique name in a cluster. If two containers has the same name,then the docker DNS can't uniquely identify the container host.
+##### Note:Ensure that each container has a unique name.
 
-### Q) Why container's names should be unique in the cluster?
-If two containers are with same name, it will be difficult to docker to dns to those containers.
+### Q) What kind of technical support is available?
+For technical support, you can use InstantBigData slack channel or use support email ([Ask for help](https://github.com/DCEngines/InstantBigData/wiki#ask-for-help)). Please note that our support is limited to infrastructure issues such as inability to access the cluster or problems during the provisioning of a cluster. We do not provide technical support for any BigData software.
 
-### Q) What kind of technical support does InstantBigData provide?
-The clusters provided are provisioned within 5-10 minutes and come pre-confgured. You can start using the cluster the moment its provisioned and started. In case you need technical support, you can ask for help at InstantBigData slack or at our support mail id ([Ask for help](https://github.com/DCEngines/InstantBigData/wiki#ask-for-help)). Our support is limited to issues such as inability to access a cluster or problems during the provisioning of a cluster. We do not provide technical support for BigData Tools like CDH, HDP or Hadoop software(s).
+### Q) How to access the cluster (i.e stack) from user workstation ?
+Pull the code from a https://github.com/DCEngines/InstantBigData. Go to "InstantBigData" And execute the following command to start the container on the user workstation. The user has to access the cluster only from the user workstation.
+Format: ./InstantBigData/SetUpWorkstationConainer.sh <local_user_home> <ssh_port_number> .
+Example:
+sh> "./InstantBigData/SetUpWorkstationConainer.sh /root/Workstation 23"
 
-### Q) How to access the cluster (i.e stack) from a remote host?
-Pull the code from a https://github.com/DCEngines/InstantBigData. Go to "InstantBigData" And execute the following command to start the container on a workstation/landing VM. The user has to access the cluster from a landing VM container only.
+** user_directory_path: This is the path on the user workstation, which user wants to access inside the container. User can keep his scripts/source code or personal data in this directory.  
 
-Command: "./InstantBigData/SetUpWorkstationConainer.sh /root/Workstation 10.0.7.49 23"
-
-Command Format: ./InstantBigData/SetUpWorkstationConainer.sh user_directory_path ssh_port_number .
-
-user_directory_path: This is the path on a landing VM which user wants to access inside the container, this location contains the user specific data like his scripts.  
-
-ssh_port_number: This will be the mapped port number for the 22 port of a container, this port number can be 
-
-used to login into the workstation container. 
+** ssh_port_number: ssh port on the workstation host.
+ 
 After creating the container successfully, it prints the  command to ssh inside the container as below :
 
 ssh -p 23 root@$192.168.1.2
 
 Password is root@123
 
-IBD Dataset will be accessible at "/root/datasets" this path inside a container.
+IBD Dataset will be accessible at "/root/datasets" inside the container.
