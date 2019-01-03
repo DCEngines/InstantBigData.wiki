@@ -39,6 +39,12 @@ Click the Service view link provided in CMUI to go to HDP Manager UI or CDH Mana
 
 ![CMUI Service View Image](https://github.com/DCEngines/InstantBigData/blob/master/wiki_resource/images/service-view.png)
 
+**NOTE:** In order to login Manager UI, use below credentials:
+          
+          User : admin
+
+          Password : admin
+
 ## 6. Access User Workstation
 User Workstation is additional host provided to the user besides Servicehost where one can put its apps or datasets apart from the dataset provided by InstantBigData(Yeah! we are also providing some datasets).
 One can access the workstation by ssh.
