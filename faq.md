@@ -10,8 +10,8 @@ HDP package consists of a cluster of 4 containers on a host(Servicehost). Ambari
  
 For more about the package, refer to [InstantBigData wiki](https://github.com/DCEngines/InstantBigData/wiki).
 
-### Q) What `/etc/hosts` configuration to be done when an additional container is added?
-If the user adds an additional container, the user has to make the entry in /etc/hosts file for this newly added container to access web UI running on that container, the format is as below:
+### Q) What `hosts file` configuration to be done when an additional container is added?
+If the user adds an additional container, the user has to make the entry in hosts file for this newly added container to access web UI running on that container, the format is as below:
 ```sh
 <Servicehost_IP>    as.ibd ag1.ibd ag2.ibd ag3.ibd <container_host_name>
 ```
