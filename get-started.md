@@ -1,6 +1,6 @@
 # Get Started
 
-## Post Installation Steps
+## Post Installation CheckList
 **Please follow these steps before accessing any service. These are the post installation configuration steps that one has to do for accessing the InstantBigData services**
 
 ### 1. VPN Connection
