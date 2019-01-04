@@ -176,18 +176,33 @@ For technical support, you can use InstantBigData slack channel or use support e
 
 ### Q) How to access the cluster (i.e stack) from user workstation ?
 Pull the code from a https://github.com/DCEngines/InstantBigData. Go to "InstantBigData" And execute the following command to start the container on the user workstation. The user has to access the cluster only from the user workstation.
-Format: ./InstantBigData/SetUpWorkstationConainer.sh <local_user_home> <ssh_port_number> .
+
+> Format: ./SetUpWorkstationConainer.sh <local_user_home> <container_name> <ssh_port_number> .
+
 Example:
-sh> "./InstantBigData/SetUpWorkstationConainer.sh /root/Workstation 23"
 
-** user_directory_path: This is the path on the user workstation, which user wants to access inside the container. User can keep his scripts/source code or personal data in this directory.  
+```sh
+sh> "./SetUpWorkstationConainer.sh /root/Workstation workstation 23"
+```
 
-** ssh_port_number: ssh port on the workstation host.
+* user_directory_path: This is the path on the user workstation, which user wants to access inside the container. User can keep his scripts/source code or personal data in this directory.  
+
+* container_name: name of container.
+
+* ssh_port_number: ssh port on the workstation host.
  
-After creating the container successfully, it prints the  command to ssh inside the container as below :
+After creating the container successfully, it prints the  command to ssh inside the container as below.
 
-ssh -p 23 root@$192.168.1.2
+```sh
+ssh -p 23 root@$<worstation-host>
+```
 
 Password is root@123
 
-IBD Dataset will be accessible at "/root/datasets" inside the container.
+> IBD Dataset will be accessible at "/root/datasets" inside the container.
+
+### Q) Ambari UI showing all services stopped when I start my cluster?
+It takes time(2-10mins) to start all services by itself after every start of cluster. But one can start services it's own using the Ambari UI.
+
+### Q) Cloudera UI showing all services stopped when I start my cluster?
+It takes time(2-10mins) to start all services by itself after every start of cluster. But one can start services it's own using the cloudera UI.
