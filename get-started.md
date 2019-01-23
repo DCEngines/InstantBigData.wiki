@@ -24,7 +24,7 @@ in case of HDP, add below entries to **/etc/hosts** file.
 ```
 
 ### 3. User Workstation
-User Workstation is an additional host provided to the user besides Servicehost which user can use to keep personal datasets/source code etc. In addition to this some sample dataset is also provided by InstantBigData. One can access the workstation by ssh.We have provided Cloudera Distribution of Hadoop(CDH) jars and also installed Hortonworks Data Platform(HDP) binaries on workstation container.So using this we can access and use CDH and HDP services for workstation container also.But to do so we need to do proper configrations of all CDH and HDP enviornment variables as well as configration files. 
+User Workstation is an additional host provided to the user besides Servicehost which user can use to keep personal datasets/source code etc. In addition to this some sample dataset is also provided by InstantBigData. One can access the workstation by ssh.We have provided Cloudera Distribution of Hadoop(CDH) jars and also installed Hortonworks Data Platform(HDP) client binaries on workstation container.So using this we can access and use CDH and HDP services for workstation container also.But to do so we need to do proper configrations of all CDH and HDP enviornment variables as well as configration files. 
 
 Example:
 sh> ssh root@<Ubuntu_Desktop_node_ip> 
