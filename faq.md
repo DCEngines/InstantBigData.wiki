@@ -185,7 +185,8 @@ Login to precreated workstation container by following command
 
 ex: docker exec -it workstation bash
 
-We have provided Cloudera Distribution of Hadoop(CDH) jars and also installed Hortonworks Data Platform(HDP) binaries on workstation container.So using this we can access and use CDH and HDP services for workstation container also.But to do so we need to do proper configrations of all CDH and HDP enviornment variables as well as configration files.
+We have provided Cloudera Distribution of Hadoop(CDH) jars and also installed Hortonworks Data Platform(HDP) 
+client binaries on workstation container.So using this we can access and use CDH and HDP services for workstation container also.But to do so we need to do proper configrations of all CDH and HDP enviornment variables as well as configration files.
 
 _**IBD sample dataset will be accessible at "/home/dataset" inside the workstaion container which is present inside ubuntu desktop node.**_
 
