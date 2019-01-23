@@ -30,6 +30,7 @@ Example:
 sh> ssh root@<workstation_node_ip> 
 
 Login to precreated workstation container by following command
+
 ex: docker exec -it workstation bash
 
 ## How to Access different hadoop Services
