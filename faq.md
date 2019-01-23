@@ -179,7 +179,7 @@ The user workstation, by default, is not in the same private network (docker ove
 
 ssh to user workstation
 
-sh> ssh root@<workstation_node_ip>
+sh> ssh root@<ubuntu_desktop_node_ip>
 
 Login to precreated workstation container by following command
 
