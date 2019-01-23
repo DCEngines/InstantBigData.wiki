@@ -24,33 +24,13 @@ in case of HDP, add below entries to **/etc/hosts** file.
 ```
 
 ### 3. User Workstation
-User Workstation is an additional host provided to the user besides Servicehost which user can use to keep personal  datasets/source code etc. In addition to this some sample dataset is also provided by InstantBigData. One can access the workstation by ssh.
-```sh
-sh> ssh root@<work_node_ip> -p 22
-``` 
-#### A. Create User Workstation Container
- The user workstation, by default, is not in the same private network (docker overlay network) as the hadoop cluster (Please note that Hadoop cluster runs in an independent docker overlay network). Hence user needs to create a docker container which is part of the hadoop cluster's private network to access hadoop services (like hive, hbase, spark etc) without using additional proxy. Follow below simple steps to add a container and use it for accessing hadoop services 
-1) ssh to user workstation
-2) Pull the code from a https://github.com/DCEngines/InstantBigData. 
-3) Go to "InstantBigData" directory and execute the following command to start the container. 
-
-> Format: ./SetUpWorkstationConainer.sh <user_directory_path> <container_name> <ssh_port_number> .
-
-* user_directory_path: This is the path on the user workstation, which user wants to access inside the container. User can keep his scripts/source code or personal data in this directory.  
-
-* container_name: name to be assigned to the container.
-
-* ssh_port_number: Mapped ssh port on the workstation host. 
+User Workstation is an additional host provided to the user besides Servicehost which user can use to keep personal datasets/source code etc. In addition to this some sample dataset is also provided by InstantBigData. One can access the workstation by ssh.We have provided Cloudera Distribution of Hadoop(CDH) jars and also installed Hortonworks Data Platform(HDP) binaries on workstation container.So using this we can access and use CDH and HDP services for workstation container also.But to do so we need to do proper configrations of all CDH and HDP enviornment variables as well as configration files. 
 
 Example:
+sh> ssh root@<workstation_node_ip> 
 
-```sh
-sh> "./SetUpWorkstationConainer.sh /root/Workstation workstation 23"
-ssh -p 23 root@<worstation-host-ip>
-```
- 
-The command output also prints ssh command outline. On how to ssh inside the newly created container directly from the client host (like the user laptop) via VPN. 
-Password is root@123
+Login to precreated workstation container byy following command
+ex: docker exec -it workstation bash
 
 ## How to Access different hadoop Services
 
