@@ -187,7 +187,7 @@ ex: docker exec -it workstation bash
 
 We have provided Cloudera Distribution of Hadoop(CDH) jars and also installed Hortonworks Data Platform(HDP) binaries on workstation container.So using this we can access and use CDH and HDP services for workstation container also.But to do so we need to do proper configrations of all CDH and HDP enviornment variables as well as configration files.
 
-IBD sample dataset will be accessible at "/home/dataset" inside the container.
+_**IBD sample dataset will be accessible at "/home/dataset" inside the workstaion container which is present inside ubuntu desktop node.**_
 
 ### Q) Ambari UI or Cloudera UI showing all services stopped when I start my cluster?
 After every start of cluster, It takes few minutes (max 5-8 mins) for all services to reach RUNNING state. But user can manually restart all services from Service Manager (Ambari or Cloudera) UI. Refer to Cloudera Manager or Ambari administrative manual on how-to-do the same.
