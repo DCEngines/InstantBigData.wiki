@@ -30,6 +30,7 @@ User can login into workstation container by using following:
 Firstly login to desktop machine and then do ssh using following command:
  
 ssh root@10.0.7.253 -p 23
+
 password:root@123
 ## How to Access different hadoop Services
 
