@@ -174,16 +174,13 @@ Go to `Contianers` section in CMUI. Click the `Add Container` button. It will as
 ### Q) What kind of technical support is available?
 For technical support, you can use InstantBigData slack channel or use support email ([Ask for help](https://github.com/DCEngines/InstantBigData/wiki#ask-for-help)). Please note that our support is limited to infrastructure issues such as inability to access the cluster or problems during the provisioning of a cluster. We do not provide technical support for any BigData software.
 
-### Q) How to access the cluster (i.e stack) from user workstation ?
-The user workstation, by default, is not in the same private network (docker overlay network) as the hadoop cluster (Please note that Hadoop cluster runs in an independent docker overlay network). Hence user needs to create a docker container which is part of the hadoop cluster's private network to access hadoop services (like hive, hbase, spark etc) without using additional proxy. Follow below simple steps to add a container and use it for accessing hadoop services
+### Q) How to access user workstation container ?
+User can login into workstation container by using following :
+Firstly login to desktop machine and then do ssh using following command:
+ 
+ssh root@10.0.7.253 -p 23
 
-ssh to user workstation
-
-sh> ssh root@<ubuntu_desktop_node_ip>
-
-Login to precreated workstation container by following command
-
-ex: docker exec -it workstation bash
+password:root@123
 
 We have provided Cloudera Distribution of Hadoop(CDH) jars and also installed Hortonworks Data Platform(HDP) 
 client binaries on workstation container.So using this we can access and use CDH and HDP services for workstation container also.But to do so we need to do proper configrations of all CDH and HDP enviornment variables as well as configration files.
