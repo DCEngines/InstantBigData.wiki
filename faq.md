@@ -176,10 +176,9 @@ For technical support, you can use InstantBigData slack channel or use support e
 
 ### Q) How to access user workstation container ?
 User can login into workstation container by using following :
-Firstly login to desktop machine and then do ssh using following command:
- 
+```sh
 ssh root@10.0.7.253 -p 23
-
+```
 password:root@123
 
 We have provided Cloudera Distribution of Hadoop(CDH) jars and also installed Hortonworks Data Platform(HDP) 
