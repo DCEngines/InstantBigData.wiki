@@ -8,3 +8,4 @@ The Dashboard provides information about the active host and Docker running on i
 * CPU and Memory on active host.
 
 ![CMUI Dashboard Image](https://github.com/DCEngines/InstantBigData/blob/master/wiki_resource/images/dashboard.png)
+![CMUI Dashboard Image](https://github.com/DCEngines/InstantBigData/blob/master/wiki_resource/images/cloudera_dashboard.png)
